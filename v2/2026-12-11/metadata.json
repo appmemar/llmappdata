@@ -1,0 +1,9 @@
+{
+  "fetch_date": "2026-12-11",
+  "fetch_timestamp": "2026-12-11T22:41:40.206170+00:00",
+  "total_models": 705,
+  "api_status": 200,
+  "source_name": "models.dev",
+  "source_url": "https://models.dev/catalog.json?type=all",
+  "source_license": "MIT"
+}
